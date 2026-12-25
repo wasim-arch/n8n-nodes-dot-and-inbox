@@ -1,0 +1,54 @@
+{
+  "name": "n8n-nodes-dot-and-inbox",
+  "version": "0.1.0",
+  "description": "Estimate the cost of a new UK business .com and one to five mailboxes with Dot & Inbox.",
+  "license": "MIT",
+  "homepage": "https://dot-and-inbox.wasimt.chatgpt.site/agents/",
+  "author": {
+    "name": "Pendura Ltd",
+    "email": "wasim@penduraltd.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wasim-arch/n8n-nodes-dot-and-inbox.git"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "dot-and-inbox",
+    "business-email",
+    "domain",
+    "estimate"
+  ],
+  "files": [
+    "dist",
+    "examples"
+  ],
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint",
+    "dev": "n8n-node dev",
+    "test": "node --test tests/*.test.cjs",
+    "lint:source": "eslint nodes --max-warnings=0"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "nodes": [
+      "dist/nodes/DotAndInbox/DotAndInbox.node.js"
+    ],
+    "credentials": []
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.7.4",
+    "eslint": "9.29.0",
+    "n8n-workflow": "2.50.15",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "bugs": {
+    "url": "https://github.com/wasim-arch/n8n-nodes-dot-and-inbox/issues",
+    "email": "wasim@penduraltd.com"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "node": "n8n-nodes-dot-and-inbox.dotAndInbox",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Communication", "Productivity"],
+  "resources": {
+    "primaryDocumentation": [
+      { "url": "https://dot-and-inbox.wasimt.chatgpt.site/agents/" }
+    ]
+  },
+  "alias": ["UK", "domain", "business email", "mailbox", "estimate", ".com"]
+}

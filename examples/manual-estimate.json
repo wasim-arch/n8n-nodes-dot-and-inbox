@@ -1,0 +1,55 @@
+{
+  "name": "Dot & Inbox | UK .com handover estimate",
+  "active": false,
+  "nodes": [
+    {
+      "name": "Manual test",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "id": "0c3c995f-3a94-4925-96d1-fa53bf30da4f",
+      "parameters": {},
+      "position": [
+        0,
+        240
+      ],
+      "notes": "Run manually. Keep the workflow inactive.",
+      "notesInFlow": true
+    },
+    {
+      "id": "afe29cec-0ac2-4d96-988a-010f019239b0",
+      "name": "Dot & Inbox",
+      "type": "n8n-nodes-dot-and-inbox.dotAndInbox",
+      "typeVersion": 1,
+      "position": [
+        340,
+        240
+      ],
+      "parameters": {
+        "operation": "getEstimate",
+        "newUkDomain": false,
+        "noMigrationOrHosting": false,
+        "inboxes": 2
+      },
+      "notesInFlow": true,
+      "notes": "Keep inactive. Check both conditions first. The example uses two separate 15 GB logins."
+    }
+  ],
+  "connections": {
+    "Manual test": {
+      "main": [
+        [
+          {
+            "node": "Dot & Inbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}

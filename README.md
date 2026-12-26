@@ -6,7 +6,7 @@ A studio can use **Get Estimate** when preparing a website handover. For two mai
 
 **Pre-launch only.** The node cannot check domain availability, place orders, take payments, change DNS, create mailboxes or send messages. The customer would hold the domain. DNS setup is planned. Premium domains, existing domains, transfers, mail migration and website hosting are outside this offer.
 
-[View the two-mailbox brief](https://dot-and-inbox.wasimt.chatgpt.site/quote/2/?test=1) · [API documentation](https://dot-and-inbox.wasimt.chatgpt.site/agents/) · [OpenAPI specification](https://dot-and-inbox.wasimt.chatgpt.site/openapi.json)
+[View the two-mailbox brief](https://dotandinbox.com/quote/2/?test=1) · [API documentation](https://dotandinbox.com/agents/) · [OpenAPI specification](https://dotandinbox.com/openapi.json)
 
 ## Install
 
@@ -44,7 +44,7 @@ Use integer pence for calculations. In an Edit Fields node, map `{{ $json.client
 
 ## Data handling and errors
 
-Each execution makes one anonymous HTTPS GET per distinct eligible count when successful, for example [the two-mailbox request](https://dot-and-inbox.wasimt.chatgpt.site/api/v1/quotes/2.json?test=1). The count is the only input in the request. A fixed `test=1` flag separates pre-launch tests. The service also receives normal HTTP connection metadata. Keep names, addresses, desired domains and client documents out of test workflows. n8n may store execution history.
+Each execution makes one anonymous HTTPS GET per distinct eligible count when successful, for example [the two-mailbox request](https://dotandinbox.com/api/v1/quotes/2.json?test=1). The count is the only input in the request. A fixed `test=1` flag separates pre-launch tests. The service also receives normal HTTP connection metadata. Keep names, addresses, desired domains and client documents out of test workflows. n8n may store execution history.
 
 The node rejects redirects, invalid responses and changes to the expected prices, terms or brief URL. It never substitutes a cached price from a previous execution. If a request times out, check service availability and retry. If the offer changes, confirm the new terms with Dot & Inbox and use an updated node. With **Continue** enabled, a failed item contains an error message without a price. Successful items retain their link to the matching input item.
 
